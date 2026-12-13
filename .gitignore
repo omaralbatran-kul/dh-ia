@@ -1,0 +1,13 @@
+# Notebook and editor files
+.ipynb_checkpoints/
+*.ipynb.layout
+
+# Local files and generated output
+/.gitkeep
+/.local/
+/pilot_50.csv
+*.gguf
+
+# Local Python files
+/.venv/
+__pycache__/
